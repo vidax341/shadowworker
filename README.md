@@ -42,7 +42,7 @@ make
 
 Load the module(as root)
 ```
-insmod shadowwalker.ko
+insmod shadowworker.ko
 ```
 
 Uninstall
@@ -55,7 +55,7 @@ kill -63 0
 
 Then remove the module(as root)
 ```
-rmmod shadowwalker
+rmmod shadowworker
 ```
 
 References
